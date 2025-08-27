@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Spotify - Web Player: Music for everyone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="close">
+                <img width="30" class="invert" src="close.svg" alt="Close">
+            </div>
+            <div class="home bg-grey rounded m-1 p-1">
+                <div class="logo">
+                    <img width="110px" class="invert" src="logo.svg" alt="Spotify Logo">
+                </div>
+                <ul>
+                    <li><img class="invert" src="home.svg" alt="Home"> Home</li>
+                    <li><img class="invert" src="search.svg" alt="Search"> Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m-1 p-1">
+                <div class="heading">
+                    <img class="invert" src="playlist.svg" alt="Library Logo">
+                    <h2>Your Library</h2>
+                </div>
+                <div class="songsList">
+                    <ul>
+                        <li>
+                            <img class="invert" src="music.svg" alt="Music Icon">
+                            <div class="song-info">
+                                <div class="info">Song Name</div>
+                                <div class="songartist">Artist Name</div>
+                            </div>
+                            <div class="playnow">
+                                <span>Play Now</span>
+                                <img class="invert" src="play.svg" alt="play">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer">
+                    <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                    <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety & Privacy Center</a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+                    <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                    <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+                    <button>English</button>
+                </div>
+            </div>
+        </div>
+        <main class="right bg-grey rounded p-1">
+            <div class="header">
+                <div class="nav">
+                    <img class="invert hamburger" src="hamburger.svg" alt="Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M15 6L9.70711 11.2929C9.37377 11.6262 9.20711 11.7929 9.20711 12C9.20711 12.2071 9.37377 12.3738 9.70711 12.7071L15 18"
+                            stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9 18L14.2929 12.7071C14.6262 12.3738 14.7929 12.2071 14.7929 12C14.7929 11.7929 14.6262 11.6262 14.2929 11.2929L9 6"
+                            stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <div class="button">
+                        <button>Login</button>
+                        <button>Signup</button>
+                    </div>
+                </div>
+            </div>
+            <div class="spotifyPlaylist">
+                <h1>Spotify Playlist</h1>
+                <div class="cardContainer">
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" alt="">
+                        <h2>Midnight Vibes</h2>
+                        <p>A relaxing collection of dreamy beats, perfect for late-night study or winding down.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="">
+                        <h2>Electric Pulse</h2>
+                        <p>A retro-futuristic ride filled with energetic synths and bass-heavy tracks.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a" alt="">
+                        <h2>Ocean Dreams</h2>
+                        <p>A collection of soothing sounds inspired by the sea, perfect for relaxation.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d" alt="">
+                        <h2>Fire & Ashes</h2>
+                        <p>Intense tracks to ignite your passion and fuel your creativity.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="">
+                        <h2>Golden Hour</h2>
+                        <p>Bright and uplifting tracks that feel like watching the sunset with friends.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1513569771920-c9e1d31714af" alt="">
+                        <h2>Lost in Space</h2>
+                        <p>Cosmic tunes to elevate your spirit and take you on a journey through the stars.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76" alt="">
+                        <h2>Eternal Strings</h2>
+                        <p>Melodic tunes that resonate with your soul and bring you peace.</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="green"></circle>
+                                <path d="M9 7V17L17 12L9 7Z" fill="black"></path>
+                            </svg>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="">
+                        <h2>Shadow Beats</h2>
+                        <p>A retro-futuristic ride filled with energetic synths and bass-heavy tracks.</p>
+                    </div>
+                    <div class="playbar">
+                        <div class="playbar-content">
+                            <div class="songInfo">
+                                <div class="info">
+                                    <div class="song-title">No song playing</div>
+                                    <div class="song-artist"></div>
+                                </div>
+                            </div>
+                            <div class="playback-controls">
+                                <img src="previoussong.svg" id="previous" alt="Previous Song">
+                                <img src="pause.svg" id="play" alt="Play/Pause">
+                                <img src="nextsong.svg" id="next" alt="Next Song">
+                            </div>
+                            <div class="additional-controls">
+                                <div class="songtime">
+                                    <span id="currenttime">0:00</span> / <span id="duration">0:00</span>
+                                </div>
+                                <div class="volume">
+                                    <img width="25" src="volume.svg" alt="Volume">
+                                    <input type="range" class="volume-range" id="volume" min="0" max="100" value="50">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="seekbar-container">
+                            <div class="seekbar">
+                                <div class="circle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
