@@ -3,32 +3,21 @@ let songs = [];
 let currentSongIndex = 0;
 
 function formatTime(seconds) {
-    if (isNaN(seconds) || seconds < 0) {
-        return "00:00";
-    }
+    if (isNaN(seconds) || seconds < 0) return "00:00";
     const minutes = Math.floor(seconds / 60);
     const secs = Math.floor(seconds % 60);
     return `${minutes.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
 }
 
 async function getSongs() {
-    let a = await fetch("http://127.0.0.1:3000/songs/");
-    let response = await a.text();
-    let div = document.createElement("div");
-    div.innerHTML = response;
-    let as = div.getElementsByTagName("a");
-    songs = [];
-    for (let index = 0; index < as.length; index++) {
-        const element = as[index];
-        if (element.href.endsWith(".mp3")) {
-            songs.push(element.href.split("/songs/")[1]);
-        }
-    }
+    let response = await fetch("/songs.json");
+    let data = await response.json();
+    songs = data.audioFiles.map(file => file.fileName);
     return songs;
 }
 
 const updatePlaybarInfo = (track) => {
-    const cleanName = track.replaceAll("%20", " ").replace(".mp3", "");
+    const cleanName = track.replace(".mp3", "");
     const parts = cleanName.split(" - ");
     const songTitle = parts.length > 1 ? parts[0].trim() : cleanName;
     const songArtist = parts.length > 1 ? parts[1].trim() : "Unknown Artist";
@@ -70,7 +59,7 @@ async function main() {
     if (songUL) {
         let html = "";
         for (const song of songs) {
-            const cleanName = song.replaceAll("%20", " ").replace(".mp3", "");
+            const cleanName = song.replace(".mp3", "");
             const parts = cleanName.split(" - ");
             const songTitle = parts.length > 1 ? parts[0].trim() : cleanName;
             const songArtist = parts.length > 1 ? parts[1].trim() : "Unknown Artist";
@@ -149,9 +138,7 @@ async function main() {
     });
     document.querySelector(".hamburger")?.addEventListener("click", () => {
         const leftSidebar = document.querySelector(".left");
-        if (leftSidebar) {
-            leftSidebar.classList.toggle("show");
-        }
+        if (leftSidebar) leftSidebar.classList.toggle("show");
     });
     document.querySelector(".right")?.addEventListener("click", (e) => {
         const leftSidebar = document.querySelector(".left");
@@ -162,7 +149,7 @@ async function main() {
     let volumeInput = document.querySelector(".volume-range");
     if (volumeInput) {
         currentSong.volume = volumeInput.value / 100;
-        volumeInput.addEventListener("change", (e) => {
+        volumeInput.addEventListener("input", (e) => {
             let volume = e.target.value / 100;
             currentSong.volume = volume;
         });
